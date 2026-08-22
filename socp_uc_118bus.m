@@ -1,13 +1,4 @@
-%% ============================================================
-%  Multi-period SOCP-OPF + UC over n_n samples, solved with COPT
-%  (Cardinal Optimizer) via YALMIP instead of Gurobi.
-%
-%  Requirements:
-%    - COPT installed + valid licence
-%    - COPT-MATLAB toolbox installed (coptmex_install)
-%    - YALMIP release >= R20230622 (COPT interface)
-%  Check with:  which coptmex   /   optimize([],[],sdpsettings('solver','copt'))
-% ============================================================
+
 
 % load('data_118bus.mat')
 tic
