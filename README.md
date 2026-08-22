@@ -142,11 +142,6 @@ Selected by grid search with 4-fold cross-validation.
 | `wind_test_b.csv` | Biased test set — drawn close to the training distribution. |
 | `wind_test_unb.csv` | Unbiased test set — deliberately less similar to the training distribution, used to measure out-of-sample robustness under distribution shift. |
 
-## Usage
-
-1. Run `socp_uc_118bus.m` in MATLAB to solve the UC problem across the wind and demand scenarios and generate the optimal commitment labels.
-2. Run `SVM_crossvalidation` to train the per-(unit, hour) classifiers with 4-fold cross-validation. The selected model is saved to `best_svm.joblib`.
-3. Load `best_svm.joblib` to predict commitments for a new feature vector, then inject the prediction into the solver as a MIP start.
 
 !! for randomforest joblib file contact me because it is large and can not be uploaded:
 mahtabseyedmirzaei@gmail.com
